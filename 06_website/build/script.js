@@ -33,6 +33,12 @@ const WEBHOOK_URL = '';
   }
 
   if (video) {
+    /* Velocidade 1,5x (teste pedido pela cliente). Reaplica porque alguns navegadores resetam ao carregar. */
+    const INTRO_SPEED = 1.5;
+    const applySpeed = () => { try { video.defaultPlaybackRate = INTRO_SPEED; video.playbackRate = INTRO_SPEED; } catch (e) {} };
+    applySpeed();
+    video.addEventListener('loadedmetadata', applySpeed);
+    video.addEventListener('play', applySpeed);
     const fallback = setTimeout(exitIntro, 15000);
     video.addEventListener('ended', () => {
       clearTimeout(fallback);
