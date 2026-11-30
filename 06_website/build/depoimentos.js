@@ -126,13 +126,21 @@
     let start = 0;
     let busy = false;
 
+    const svgPrev = '<svg width="10" height="16" viewBox="0 0 10 16" fill="none" aria-hidden="true"><path d="M9 1L1 8l8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const svgNext = '<svg width="10" height="16" viewBox="0 0 10 16" fill="none" aria-hidden="true"><path d="M1 1l8 7-8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+    // Setas nas laterais: [‹] [cards] [›]
+    const stage = document.createElement('div');
+    stage.className = 'depoimentos__stage';
+    grid.parentNode.insertBefore(stage, grid);
+    stage.insertAdjacentHTML('beforeend', `<button type="button" class="depoimentos__arrow depoimentos__arrow--prev" data-dir="-1" aria-label="Depoimentos anteriores">${svgPrev}</button>`);
+    stage.appendChild(grid);
+    stage.insertAdjacentHTML('beforeend', `<button type="button" class="depoimentos__arrow depoimentos__arrow--next" data-dir="1" aria-label="Próximos depoimentos">${svgNext}</button>`);
+
     const nav = document.createElement('div');
     nav.className = 'depoimentos__nav';
-    nav.innerHTML = `
-      <button type="button" class="depoimentos__arrow" data-dir="-1" aria-label="Depoimentos anteriores">&#8249;</button>
-      <span class="depoimentos__count" aria-live="polite"></span>
-      <button type="button" class="depoimentos__arrow" data-dir="1" aria-label="Próximos depoimentos">&#8250;</button>`;
-    grid.insertAdjacentElement('afterend', nav);
+    nav.innerHTML = '<span class="depoimentos__count" aria-live="polite"></span>';
+    stage.insertAdjacentElement('afterend', nav);
     const count = nav.querySelector('.depoimentos__count');
 
     function render() {
@@ -143,7 +151,9 @@
       grid.style.setProperty('--dep-cols', n);
       wireToggles(grid);
       count.textContent = `${pad(start + 1)} / ${pad(list.length)}`;
-      nav.hidden = list.length <= perView();
+      const few = list.length <= perView();
+      nav.hidden = few;
+      stage.classList.toggle('is-static', few);
     }
 
     function go(dir) {
@@ -159,7 +169,7 @@
       }, 400);
     }
 
-    nav.addEventListener('click', (e) => {
+    stage.addEventListener('click', (e) => {
       const b = e.target.closest('.depoimentos__arrow');
       if (b) go(Number(b.dataset.dir));
     });
