@@ -11,3 +11,6 @@
 
 # Pacotes baixados do Drive (passam do limite de 100MB do GitHub)
 *.zip
+
+# Acervo bruto (fotos e renders originais) fica fora do git
+08_acervo/**
