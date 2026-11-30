@@ -1,0 +1,77 @@
+# Reorganização da pasta (30/11/2026)
+
+Nada foi apagado. Origem → destino:
+
+- `00_Contexto.md` → `00_context/_resumos_antigos/`
+- `01_Website.md` → `00_context/_resumos_antigos/`
+- `02_Conteudo.md` → `00_context/_resumos_antigos/`
+- `03_Reunioes.md` → `00_context/_resumos_antigos/`
+- `04_Status.md` → `00_context/_resumos_antigos/`
+- `05_Assets.md` → `00_context/_resumos_antigos/`
+- `06_LeadFlow.md` → `00_context/_resumos_antigos/`
+- `memory` → `00_context/`
+- `indesigns_operating_system.md` → `00_context/`
+- `IDV/Documentos` → `01_brand/idv/`
+- `IDV/Tipografia` → `01_brand/idv/`
+- `IDV/screenshots` → `01_brand/idv/`
+- `IDV/11.JPG` → `01_brand/idv/logos_e_capturas/`
+- `IDV/12.JPG` → `01_brand/idv/logos_e_capturas/`
+- `IDV/13.JPG` → `01_brand/idv/logos_e_capturas/`
+- `IDV/Captura de tela 2026-05-19 004732.png` → `01_brand/idv/logos_e_capturas/`
+- `IDV/Design sem nome (1).png` → `01_brand/idv/logos_e_capturas/`
+- `IDV/Design sem nome.png` → `01_brand/idv/logos_e_capturas/`
+- `IDV/LOGO INICIO.png` → `01_brand/idv/logos_e_capturas/`
+- `IDV/Logo Hero.png` → `01_brand/idv/logos_e_capturas/`
+- `Abordagens` → `03_acquisition/`
+- `GMB` → `03_acquisition/`
+- `servicos/Indesigns-Plano-de-Trafego-Pago.pdf` → `03_acquisition/trafego_pago/`
+- `servicos/roteiro-videos-legendas-indesigns.md` → `03_acquisition/content/`
+- `06_website/ChatGPT Image 17 de ago. de 2026, 10_09_28.png` → `06_website/_referencias/`
+- `06_website/ChatGPT Image 17 de ago. de 2026, 10_26_19.png` → `06_website/_referencias/`
+- `06_website/mockupmobile.png` → `06_website/_referencias/`
+- `06_website/print home.png` → `06_website/_referencias/`
+- `06_website/web.png` → `06_website/_referencias/`
+- `06_website/58dae990-9e2e-4cc4-b1f3-0d78986914cd.jpeg` → `06_website/_referencias/`
+- `06_website/Gemini_Generated_Image_vptlmvvptlmvvptl.jpeg` → `06_website/_referencias/`
+- `06_website/mockupmobile.png2.jpeg` → `06_website/_referencias/`
+- `06_website/antigravity.google.zip` → `06_website/_referencias/`
+- `Claude Design Diagnostico` → `06_website/_referencias/`
+- `script.js` → `06_website/_legado_v1/`
+- `projeto-116-sul.html` → `06_website/_legado_v1/`
+- `projeto-noroeste.html` → `06_website/_legado_v1/`
+- `projeto-orbis.html` → `06_website/_legado_v1/`
+- `robots.txt` → `06_website/_legado_v1/`
+- `sitemap.xml` → `06_website/_legado_v1/`
+- `_index.html.bak` → `06_website/_legado_v1/`
+- `_styles.css.bak` → `06_website/_legado_v1/`
+- `assets` → `06_website/_legado_v1/`
+- `cobertura-116-sul` → `06_website/_legado_v1/`
+- `cobertura-porto-seguro` → `06_website/_legado_v1/`
+- `residencia-noroeste` → `06_website/_legado_v1/`
+- `links` → `06_website/_legado_v1/`
+- `servicos/index.html` → `06_website/_legado_v1/servicos/`
+- `clinica-orbis/index.html` → `06_website/_legado_v1/clinica-orbis/`
+- `projetos/PROJETO CECITA/drive-download-20260921T203448Z-1-001` → `08_acervo/cecita/`
+- `projetos/Projeto Verter/COMO ERA ANTES` → `08_acervo/projeto-verter/`
+- `projetos/Projeto Verter/Vídeos` → `08_acervo/projeto-verter/`
+- `projetos/Recanto do Jaburu/COMO ERA ANTES` → `08_acervo/recanto-do-jaburu/`
+- `projetos/Recanto do Jaburu/drive-download-20260921T200307Z-1-001.zip` → `08_acervo/recanto-do-jaburu/`
+- `projetos/Video insize/ssstik.io_1796053965592.mp4` → `08_acervo/insize/`
+- `projetos/index.html` → `08_acervo/_diversos/`
+- `clinica-orbis/ENTREGA` → `08_acervo/orbis/`
+- `clinica-orbis/drive-download-20260921T203954Z-1-001.zip` → `08_acervo/orbis/`
+- `IDV/Fotos para o site/116 Sul` → `08_acervo/fotos_para_o_site/`
+- `IDV/Fotos para o site/IDV` → `08_acervo/fotos_para_o_site/`
+- `IDV/Fotos para o site/Noroeste` → `08_acervo/fotos_para_o_site/`
+- `IDV/Fotos para o site/Orbis` → `08_acervo/fotos_para_o_site/`
+- `IDV/Fotos para o site/Penteadeira` → `08_acervo/fotos_para_o_site/`
+- `IDV/Videos para o site/Capa Orbis.jpg` → `08_acervo/videos_site/`
+- `IDV/Videos para o site/Cobertura porto seguro.mp4` → `08_acervo/videos_site/`
+- `IDV/Videos para o site/INDESIGNS GIF COLORIDO.mp4` → `08_acervo/videos_site/`
+- `IDV/Videos para o site/Video Projeto orbis.mp4` → `08_acervo/videos_site/`
+- `IDV/Videos para o site/capa insize.jpg` → `08_acervo/videos_site/`
+- `IDV/Videos para o site/tiktok.mp4` → `08_acervo/videos_site/`
+- `Sobre/image.png` → `08_acervo/sobre/`
+- `Fotos site e projetos/00.jpg` → `08_acervo/_diversos/`
+- `Fotos site e projetos/Sistematização EPS.pdf` → `08_acervo/_diversos/`
+- `Fotos site e projetos/Sistematização.pdf` → `08_acervo/_diversos/`
