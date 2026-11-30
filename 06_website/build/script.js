@@ -861,6 +861,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeBtn = document.getElementById('lightboxClose');
   const prevBtn = document.getElementById('lightboxPrev');
   const nextBtn = document.getElementById('lightboxNext');
+  if (!lightbox || !lightboxImg || !closeBtn || !prevBtn || !nextBtn) return;
   let current = 0;
   const srcs = Array.from(items).map(i => i.href);
 
