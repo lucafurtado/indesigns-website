@@ -46,55 +46,149 @@
     const author = d.clientRole
       ? `${escapeHTML(d.clientName)}, ${escapeHTML(d.clientRole)}`
       : escapeHTML(d.clientName);
+    const link = d.projectSlug
+      ? `<a class="depoimento__link" href="/${escapeHTML(d.projectSlug)}/">Ver projeto</a>`
+      : '';
     return `
-      <blockquote class="depoimento reveal" data-id="${escapeHTML(d.id)}">
+      <blockquote class="depoimento" data-id="${escapeHTML(d.id)}">
         <p class="depoimento__text depoimento__text--highlight">"${escapeHTML(d.highlight)}"</p>
         <div class="depoimento__text depoimento__text--full" hidden>${paragraphsHTML(d.text)}</div>
         <button type="button" class="depoimento__toggle" aria-expanded="false">${LABEL_OPEN}</button>
         <footer class="depoimento__author">
           <cite class="depoimento__name">${author}</cite>
           <span class="depoimento__project">${escapeHTML(d.projectName)}</span>
+          ${link}
         </footer>
       </blockquote>`;
+  }
+
+  const FOLD_MS = 600;
+
+  // Abre ou recolhe um card com transição de altura (ritmo editorial, sem bounce)
+  function setOpen(card, open) {
+    const btn = card.querySelector('.depoimento__toggle');
+    const highlight = card.querySelector('.depoimento__text--highlight');
+    const full = card.querySelector('.depoimento__text--full');
+    if (!btn || card.classList.contains('is-open') === open) return;
+    const from = card.offsetHeight;
+    highlight.hidden = open;
+    full.hidden = !open;
+    card.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? LABEL_CLOSE : LABEL_OPEN;
+    const to = card.offsetHeight;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    card.style.height = from + 'px';
+    card.style.overflow = 'hidden';
+    card.offsetHeight; // força reflow
+    card.classList.add('is-folding');
+    card.style.height = to + 'px';
+    clearTimeout(card.__foldT);
+    card.__foldT = setTimeout(() => {
+      card.classList.remove('is-folding');
+      card.style.height = '';
+      card.style.overflow = '';
+    }, FOLD_MS);
+  }
+
+  function closeAll(root) {
+    root.querySelectorAll('.depoimento.is-open').forEach((c) => setOpen(c, false));
   }
 
   function wireToggles(root) {
     root.querySelectorAll('.depoimento__toggle').forEach((btn) => {
       btn.addEventListener('click', () => {
         const card = btn.closest('.depoimento');
-        const highlight = card.querySelector('.depoimento__text--highlight');
-        const full = card.querySelector('.depoimento__text--full');
-        const expanded = btn.getAttribute('aria-expanded') === 'true';
-        highlight.hidden = !expanded;
-        full.hidden = expanded;
-        card.classList.toggle('is-open', !expanded);
-        btn.setAttribute('aria-expanded', String(!expanded));
-        btn.textContent = expanded ? LABEL_OPEN : LABEL_CLOSE;
+        setOpen(card, !card.classList.contains('is-open'));
       });
     });
+  }
+
+  // Recolhe automaticamente quando a pessoa sai da seção
+  function autoCollapse(section, root) {
+    if (!('IntersectionObserver' in window) || !section) return;
+    new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (!e.isIntersecting) closeAll(root); });
+    }, { threshold: 0 }).observe(section);
+  }
+
+  function perView() {
+    if (window.matchMedia('(max-width: 700px)').matches) return 1;
+    if (window.matchMedia('(max-width: 1024px)').matches) return 2;
+    return 3;
+  }
+
+  const pad = (n) => String(n).padStart(2, '0');
+
+  // Carrossel: no máximo 3 por vez, avança só no clique, gira por todos
+  function buildCarousel(grid, list) {
+    const section = grid.closest('section');
+    let start = 0;
+    let busy = false;
+
+    const nav = document.createElement('div');
+    nav.className = 'depoimentos__nav';
+    nav.innerHTML = `
+      <button type="button" class="depoimentos__arrow" data-dir="-1" aria-label="Depoimentos anteriores">&#8249;</button>
+      <span class="depoimentos__count" aria-live="polite"></span>
+      <button type="button" class="depoimentos__arrow" data-dir="1" aria-label="Próximos depoimentos">&#8250;</button>`;
+    grid.insertAdjacentElement('afterend', nav);
+    const count = nav.querySelector('.depoimentos__count');
+
+    function render() {
+      const n = Math.min(perView(), list.length);
+      const items = [];
+      for (let i = 0; i < n; i++) items.push(list[(start + i) % list.length]);
+      grid.innerHTML = items.map(cardHTML).join('');
+      grid.style.setProperty('--dep-cols', n);
+      wireToggles(grid);
+      count.textContent = `${pad(start + 1)} / ${pad(list.length)}`;
+      nav.hidden = list.length <= perView();
+    }
+
+    function go(dir) {
+      if (busy) return;
+      busy = true;
+      closeAll(grid);
+      grid.classList.add('is-fading');
+      setTimeout(() => {
+        start = (start + dir + list.length) % list.length;
+        render();
+        grid.classList.remove('is-fading');
+        busy = false;
+      }, 400);
+    }
+
+    nav.addEventListener('click', (e) => {
+      const b = e.target.closest('.depoimentos__arrow');
+      if (b) go(Number(b.dataset.dir));
+    });
+
+    let lastPV = perView();
+    window.addEventListener('resize', () => {
+      const pv = perView();
+      if (pv !== lastPV) { lastPV = pv; render(); }
+    });
+
+    grid.classList.add('depoimentos__grid--carousel');
+    render();
+    autoCollapse(section, grid);
   }
 
   function renderHomeGrid(list) {
     const grid = document.getElementById('depoimentosGrid');
     if (!grid) return;
-    const featured = list.filter((d) => d.featured).slice(0, 3);
     const section = grid.closest('section');
-    if (!featured.length) {
-      section?.setAttribute('hidden', '');
-      return;
-    }
-    grid.innerHTML = featured.map(cardHTML).join('');
-    wireToggles(grid);
-    grid.querySelectorAll('.reveal').forEach((el) => window.__observeReveal?.(el));
+    if (!list.length) { section?.setAttribute('hidden', ''); return; }
+    // featured primeiro, depois os demais
+    const ordered = list.filter((d) => d.featured).concat(list.filter((d) => !d.featured));
+    buildCarousel(grid, ordered);
   }
 
   function renderFeedbacksPage(list) {
     const grid = document.getElementById('feedbacksGrid');
-    if (!grid) return;
-    if (!list.length) return;
-    grid.innerHTML = list.map(cardHTML).join('');
-    wireToggles(grid);
-    grid.querySelectorAll('.reveal').forEach((el) => window.__observeReveal?.(el));
+    if (!grid || !list.length) return;
+    buildCarousel(grid, list);
   }
 
   function renderProjectTestimonial(list) {
