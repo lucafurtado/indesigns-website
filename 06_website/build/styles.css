@@ -5810,3 +5810,7 @@ iframe {
   .depoimentos__grid--carousel, .depoimento.is-folding { transition: none; }
   .depoimento.is-folding .depoimento__text { animation: none; }
 }
+
+/* Vídeo de projeto (Mega Drift) */
+.projeto-video { padding: 0 0 clamp(48px, 6vw, 80px); }
+.projeto-video__player { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--petroleo); }
