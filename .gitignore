@@ -7,3 +7,7 @@
 # Exceções — vídeos pequenos usados no site
 !06_website/build/assets/intro-gif.mp4
 !06_website/build/assets/insize.mp4
+
+
+# Pacotes baixados do Drive (passam do limite de 100MB do GitHub)
+*.zip

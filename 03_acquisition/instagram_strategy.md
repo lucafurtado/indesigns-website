@@ -69,53 +69,46 @@ Projetos residenciais e coletivos em Brasília
 
 ---
 
-## Os 4 Pilares de Conteúdo
+## Os 3 Pilares de Conteúdo
+> Estrutura definida pela consultora @SABRINAQRZ (Mai/2026). Substituiu os 4 pilares anteriores.
+> Os temas e formatos abaixo incorporam ambas as visões.
 
-### Pilar 1 — Projetos (40% do conteúdo)
-O que mostra o trabalho. O portfólio que vende.
+### Pilar 1 — Storytelling de Projetos
+Transformar projetos em narrativas. Não só o resultado final — o raciocínio, as decisões, os bastidores.
 
-**Formatos:**
-- Carrossel antes/depois com contexto (o problema que havia, a solução)
-- Foto única de detalhe bem executado com legenda que conta a história
-- Reel de tour pelo projeto entregue (com música ou narração)
+**Ângulos:**
+- *Processo & Raciocínio Criativo* — conceito, layout, escolhas estratégicas, materiais, iluminação
+- *Transformação & Jornada* — antes/depois, evolução de obra, dores do cliente, resultado final
+- *Bastidores & Vida Real* — erros, ajustes, expectativa vs. realidade, mudanças de última hora
 
-**O que NÃO fazer:** Postar render sem contexto. Render sem história é só imagem bonita.
-
----
-
-### Pilar 2 — Processo (25% do conteúdo)
-O que constrói confiança. Mostra que existe método por trás do resultado.
-
-**Formatos:**
-- Story/Reel de bastidores: visita técnica, reunião de briefing, seleção de materiais
-- Post "como funciona cada etapa do projeto"
-- Reel mostrando a evolução de um projeto (briefing → render → obra → entrega)
-
-**O que NÃO fazer:** Mostrar o caos da obra sem contexto — mostrar o processo organizado, não o canteiro bagunçado.
+**Formatos:** carrossel feed, post único com legenda longa, reel de tour
+**O que NÃO fazer:** render sem contexto. Render sem história é só imagem bonita.
 
 ---
 
-### Pilar 3 — Indira (20% do conteúdo)
-O que humaniza e cria conexão. Clientes contratam pessoas, não logos.
+### Pilar 2 — Construção de Autoridade Pessoal / Lifestyle
+Humanizar a Indira como arquiteta e como pessoa. Ponto focal: Stories diários.
 
-**Formatos:**
-- Reel falando sobre uma decisão de design que foi difícil e o que ela aprendeu
-- Post de opinião sobre tendência de arquitetura em Brasília
-- Story do dia a dia: visita a loja de acabamento, reunião com cliente, café antes de apresentação
+**Ângulos:**
+- *Visão Criativa & Referências* — o que a inspira, materiais, cores, tendências que fazem ou não sentido
+- *Rotina & Bastidores Humanizados* — POV de obra, mini-updates, café + notebook, moodboard
+- *Opinião & Autoridade Natural* — "detalhes que parecem luxo mas são só decisões inteligentes", look do dia na obra
 
-**O que NÃO fazer:** Só postar sobre trabalho. Mostrar a Indira como pessoa — com perspectiva, gosto e opinião.
+**Formatos:** stories diários (ponto focal), reels de POV, posts de opinião
+**O que NÃO fazer:** só postar sobre trabalho. Mostrar a Indira com perspectiva, gosto e opinião.
 
 ---
 
-### Pilar 4 — Autoridade (15% do conteúdo)
-O que educa e posiciona. Faz o cliente enxergar a Indira como referência antes de contratar.
+### Pilar 3 — Humanização da Arquitetura / Educativo Descomplicado
+Tornar arquitetura acessível e aplicável à vida real. Educa sem ser genérico.
 
-**Formatos:**
-- "3 perguntas que você precisa fazer antes de contratar um arquiteto"
-- "O que acontece quando você reforma sem projeto de arquitetura"
-- "Por que o render mais caro não é o melhor"
+**Ângulos:**
+- *Arquitetura para a Vida Real* — como espaços impactam rotina, conforto, funcionalidade
+- *Erros Comuns & Soluções Inteligentes* — o que não funciona na prática, o que ela faria diferente
+- *Dicas Práticas* — marcenaria, iluminação, como misturar estética e funcionalidade
 
-**O que NÃO fazer:** Conteúdo genérico que qualquer arquiteto postaria. Trazer perspectiva e opinião própria.
+**Formatos:** carrossel educativo, post texto, reel falando direto
+**O que NÃO fazer:** conteúdo genérico que qualquer arquiteto postaria. Perspectiva e opinião própria sempre.
 
 ---
 

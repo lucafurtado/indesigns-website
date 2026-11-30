@@ -181,6 +181,40 @@ Nunca: *"Comente abaixo o que achou!"* / *"Salva esse post!"* / *"Compartilha co
 
 ---
 
+### Padrão 8 — Abre com o desejo do viewer
+
+Não começa pelo projeto. Começa pelo que a audiência já quer sentir.
+
+> *"Eu tenho certeza que você queria ter uma cobertura dessa no seu prédio."*
+
+Cria identificação antes de qualquer contexto técnico.
+
+---
+
+### Padrão 9 — Pausas humanizantes
+
+Quando o desafio é grande, ela registra a reação antes de resolver.
+
+> *"Peraí."*
+> *"Respira fundo e vamos lá."*
+> *"25 pessoas? Sim, 25."*
+
+Não pula para a solução. Deixa o leitor sentir o peso do problema junto com ela.
+
+---
+
+### Padrão 10 — Narrativa contínua entre posts
+
+Ela não fecha cada post como se fosse o único. Conecta com o que veio antes e adianta o que vem depois.
+
+> *"Como eu disse no último vídeo..."*
+> *"Nas próximas semanas a gente já vai entrar na fase final."*
+> *"Vocês vão poder ver o resultado final."*
+
+Cria serialidade. O seguidor tem razão pra voltar.
+
+---
+
 ### O que ela NUNCA faz
 
 - Não escreve frases de posicionamento sobre si mesma (*"A Indesigns projeta para a vida."*)
@@ -188,9 +222,10 @@ Nunca: *"Comente abaixo o que achou!"* / *"Salva esse post!"* / *"Compartilha co
 - Não empola a entrega (*"resultado deslumbrante"*, *"transformação incrível"*)
 - Não explica o óbvio
 - Não coloca energia de social media genérica no texto
+- **Não usa travessão (—) em nenhum contexto.** Substituir por ponto final, vírgula ou reescrever a frase.
 
 ### Palavras que aparecem naturalmente na fala dela
-*a gente / peraí / que tal / e se / funciona / resolvido / setorizar / caber / fluxo / circulação / sentido / faz sentido / detalhe / antes / depois*
+*a gente / peraí / que tal / e se / funciona / resolvido / setorizar / caber / fluxo / circulação / sentido / faz sentido / detalhe / antes / depois / respira fundo / vamos lá*
 
 ### Palavras que NÃO aparecem na fala dela
 *contemplar / vivenciar / deslumbrante / incrível / exclusivo / curadoria / experiência sensorial / sofisticação*
