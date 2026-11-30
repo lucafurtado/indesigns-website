@@ -816,9 +816,9 @@ button {
 
 .sobre__grid {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
   align-items: stretch;
-  min-height: 720px;
+  min-height: 640px;
 }
 
 .sobre__img-col { position: relative; min-height: 100%; overflow: hidden; }
