@@ -82,15 +82,15 @@ Preciso, contemporâneo, brasiliense, contido. Não empolgado, não vendedor, n�
 Ver lista completa de palavras da marca em `01_brand/communication.md`.
 
 ### Preços — usar os degraus definidos
-Degrau atual (Fase 1): R$5.500–6.500 para novos projetos residenciais.
+Faixa praticada hoje (informada em 30/11/2026): R$ 4.000–8.000 por projeto, capacidade de 2 projetos novos por mês.
 Não sugerir descontos sem redução de escopo — isso está definido como regra inegociável.
 
 ### Capacidade
 Indira trabalha solo. Máximo de 2–3 projetos simultâneos.
 Escassez é argumento de valor — comunicar com naturalidade.
 
-### Canais Fase 1
-Apenas Indicações + Instagram. Não sugerir anúncios pagos neste momento.
+### Canais (Fase 2, desde 30/11/2026)
+Indicações + Instagram + Meta Ads (clique para WhatsApp, só DF, R$ 1.000/mês travados). Plano no briefing de 30/11 e guia de atendimento em `03_acquisition/abordagens/`.
 
 ---
 
@@ -100,7 +100,6 @@ Apenas Indicações + Instagram. Não sugerir anúncios pagos neste momento.
 - Não reabrir questões de posicionamento já definidas sem razão explícita
 - Não sugerir gerenciamento de obra ou ART de execução — fora do escopo da Indesigns
 - Não criar conteúdo genérico de arquitetura — a Indesigns tem perspectiva autoral
-- Não adicionar anúncios pagos ao plano antes da Fase 2
 
 ---
 

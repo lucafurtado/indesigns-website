@@ -148,3 +148,11 @@ Os 5 pilares originais (análise Cria AI) foram substituídos pelos 3 da consult
 - Stories: roteiros prontos para a Indira executar com celular
 - Reels: roteiros prontos; Indira grava quando puder
 - Entrega: PDF cronograma de junho com mockups, legendas e datas
+
+
+## 30/11/2026 — Início da Fase 2
+
+- Tráfego pago liberado: Meta Ads, clique para WhatsApp, só DF, verba travada em R$ 1.000/mês. Criativo principal: entrega MJ VX como anúncio de parceria com a Maju.
+- Atende todo tipo de projeto (residencial, comercial, condomínios), só no DF por enquanto.
+- Faixa de preço praticada: R$ 4.000 a R$ 8.000; capacidade atual de 2 projetos novos por mês. Escalar verba só quando a Indira ampliar a operação.
+- Feedbacks: carrossel de 3 por vez na home e em /feedbacks, avança só no clique.
