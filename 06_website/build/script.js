@@ -416,7 +416,7 @@ document.addEventListener('DOMContentLoaded', () => {
       place:     'Brasília, DF · 2025',
       narrative: 'Um consultório psicológico compacto, resolvido para acolher, atender e reunir até 30 pessoas sem perder sensibilidade.',
       href:      'clinica-orbis/',
-      img:       'assets/projects/orbis/hero.jpg',
+      img:       '/clinica-orbis/fotos/orbis-projeto-clinica-de-psicologia-brasilia-20.jpg',
       imgAlt:    'Orbis Psicologia, sala de atendimento com sofá, poltrona e mobiliário amadeirado',
     },
   ];
