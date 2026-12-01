@@ -111,16 +111,49 @@
           <span><strong>Local</strong> Asa Sul, Brasília</span>
           <span><strong>Área</strong> 130m²</span>
         </div>
-        <div class="project-reel" data-video="" data-title="Cobertura Porto Seguro" data-poster="/cobertura-porto-seguro/fotos/porto-seguro-reforma-area-comum-condominio-brasilia-10.jpg">
-          <div class="project-reel__ring">
-            <img src="/cobertura-porto-seguro/fotos/porto-seguro-reforma-area-comum-condominio-brasilia-10.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
-            <div class="project-reel__play">
-              <svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true">
-                <path d="M1 1l10 6-10 6V1z" fill="currentColor" opacity="0.9"/>
-              </svg>
+        <div class="project-reels" role="group" aria-label="Vídeos do projeto">
+          <div class="project-reel" role="button" tabindex="0"
+            data-video="/cobertura-porto-seguro/videos/porto-seguro-bastidores-da-obra-parte-1.mp4"
+            data-title="Cobertura Porto Seguro"
+            data-poster="/cobertura-porto-seguro/videos/porto-seguro-bastidores-da-obra-parte-1.jpg"
+            data-orientation="portrait"
+            aria-label="Assistir vídeo: Bastidores 1">
+            <div class="project-reel__ring">
+              <img src="/cobertura-porto-seguro/videos/porto-seguro-bastidores-da-obra-parte-1.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
+              <div class="project-reel__play">
+                <svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M1 1l10 6-10 6V1z" fill="currentColor" opacity="0.9"/></svg>
+              </div>
             </div>
+            <span class="project-reel__label">Bastidores 1</span>
           </div>
-          <span class="project-reel__label">Atmosfera</span>
+          <div class="project-reel" role="button" tabindex="0"
+            data-video="/cobertura-porto-seguro/videos/porto-seguro-bastidores-da-obra-parte-2.mp4"
+            data-title="Cobertura Porto Seguro"
+            data-poster="/cobertura-porto-seguro/videos/porto-seguro-bastidores-da-obra-parte-2.jpg"
+            data-orientation="portrait"
+            aria-label="Assistir vídeo: Bastidores 2">
+            <div class="project-reel__ring">
+              <img src="/cobertura-porto-seguro/videos/porto-seguro-bastidores-da-obra-parte-2.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
+              <div class="project-reel__play">
+                <svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M1 1l10 6-10 6V1z" fill="currentColor" opacity="0.9"/></svg>
+              </div>
+            </div>
+            <span class="project-reel__label">Bastidores 2</span>
+          </div>
+          <div class="project-reel" role="button" tabindex="0"
+            data-video="/cobertura-porto-seguro/videos/porto-seguro-academia-do-condominio-pronta.mp4"
+            data-title="Cobertura Porto Seguro"
+            data-poster="/cobertura-porto-seguro/videos/porto-seguro-academia-do-condominio-pronta.jpg"
+            data-orientation="portrait"
+            aria-label="Assistir vídeo: A academia">
+            <div class="project-reel__ring">
+              <img src="/cobertura-porto-seguro/videos/porto-seguro-academia-do-condominio-pronta.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
+              <div class="project-reel__play">
+                <svg width="12" height="14" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M1 1l10 6-10 6V1z" fill="currentColor" opacity="0.9"/></svg>
+              </div>
+            </div>
+            <span class="project-reel__label">A academia</span>
+          </div>
         </div>
         <div class="project-copy">
           <p>A cobertura coletiva tinha espaço e potencial que não se traduziam em uso. A reforma partiu da academia e chegou até o gourmet, transformando ambientes subutilizados em destino real para os moradores.</p>
@@ -309,6 +342,32 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="/script.js" defer></script>
+  <div class="video-modal" id="projectVideoModal" role="dialog" aria-modal="true" aria-label="Vídeos do projeto" hidden>
+    <button class="video-modal__close" aria-label="Fechar vídeo">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div class="video-modal__stage">
+      <div class="video-modal__media">
+        <video class="video-modal__player" playsinline muted controls preload="none"></video>
+        <button class="video-modal__mute" type="button" aria-label="Ativar som">Ativar som</button>
+      </div>
+      <aside class="video-modal__panel" aria-label="Ações do projeto">
+        <span class="label">VÍDEO DO PROJETO</span>
+        <h2 class="video-modal__title">Cobertura Porto Seguro</h2>
+        <p>Um olhar de perto sobre o processo e os detalhes do projeto.</p>
+        <div class="video-modal__actions">
+          <a href="/#contato" class="video-modal__action video-modal__action--primary">Vamos conversar</a>
+          <a href="https://wa.me/5561998586151" class="video-modal__action" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.instagram.com/indesigns/" class="video-modal__action" target="_blank" rel="noopener">Instagram</a>
+          <button class="video-modal__action" type="button" data-video-share>Compartilhar</button>
+        </div>
+        <div class="video-modal__related" hidden></div>
+      </aside>
+    </div>
+  </div>
+
   <script src="/depoimentos.js" defer></script>
 </body>
 </html>

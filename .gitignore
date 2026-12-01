@@ -15,3 +15,4 @@
 # Acervo bruto (fotos e renders originais) fica fora do git
 08_acervo/**
 !06_website/build/mega-drift/mega-drift.mp4
+!06_website/build/cobertura-porto-seguro/videos/*.mp4
